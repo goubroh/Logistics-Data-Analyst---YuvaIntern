@@ -1,0 +1,189 @@
+{
+  "dataset_shape": [
+    4000,
+    17
+  ],
+  "classification": {
+    "target": "on_time",
+    "model_comparison": {
+      "Logistic Regression": {
+        "test_accuracy": 0.735,
+        "test_precision": 0.7214,
+        "test_recall": 0.7251,
+        "test_f1": 0.7232,
+        "test_roc_auc": 0.8071,
+        "cv_accuracy_mean": 0.7463,
+        "cv_accuracy_std": 0.0159
+      },
+      "Decision Tree": {
+        "test_accuracy": 0.7013,
+        "test_precision": 0.6838,
+        "test_recall": 0.6963,
+        "test_f1": 0.69,
+        "test_roc_auc": 0.7683,
+        "cv_accuracy_mean": 0.7395,
+        "cv_accuracy_std": 0.0132
+      },
+      "Random Forest": {
+        "test_accuracy": 0.735,
+        "test_precision": 0.7214,
+        "test_recall": 0.7251,
+        "test_f1": 0.7232,
+        "test_roc_auc": 0.7973,
+        "cv_accuracy_mean": 0.7455,
+        "cv_accuracy_std": 0.0164
+      },
+      "Gradient Boosting": {
+        "test_accuracy": 0.7275,
+        "test_precision": 0.7071,
+        "test_recall": 0.733,
+        "test_f1": 0.7198,
+        "test_roc_auc": 0.7996,
+        "cv_accuracy_mean": 0.7425,
+        "cv_accuracy_std": 0.013
+      }
+    },
+    "best_baseline_model": "Logistic Regression",
+    "tuned_model": "Random Forest Classifier",
+    "tuned_metrics": {
+      "test_accuracy": 0.7362,
+      "test_precision": 0.7221,
+      "test_recall": 0.7277,
+      "test_f1": 0.7249,
+      "test_roc_auc": 0.8006,
+      "best_params": {
+        "model__max_depth": 6,
+        "model__min_samples_leaf": 3,
+        "model__n_estimators": 200
+      }
+    },
+    "confusion_matrix": [
+      [
+        311,
+        107
+      ],
+      [
+        104,
+        278
+      ]
+    ],
+    "feature_importances_top8": {
+      "promised_window_days": 0.752,
+      "unit_price": 0.0496,
+      "delivery_distance_km": 0.0485,
+      "order_value": 0.0451,
+      "order_dow": 0.0228,
+      "order_month": 0.0227,
+      "quantity": 0.0199,
+      "warehouse_North": 0.0048
+    },
+    "train_size": 3200,
+    "test_size": 800,
+    "positive_class_rate": 0.4775
+  },
+  "regression_exploratory": {
+    "target": "delivery_lag_days",
+    "model_comparison": {
+      "Linear Regression": {
+        "test_RMSE": 1.5694,
+        "test_MAE": 1.1695,
+        "test_R2": -0.0111,
+        "cv_RMSE_mean": 1.5822
+      },
+      "Decision Tree": {
+        "test_RMSE": 1.7419,
+        "test_MAE": 1.2114,
+        "test_R2": -0.2457,
+        "cv_RMSE_mean": 1.6589
+      },
+      "Random Forest": {
+        "test_RMSE": 1.5648,
+        "test_MAE": 1.1669,
+        "test_R2": -0.0052,
+        "cv_RMSE_mean": 1.5826
+      },
+      "Gradient Boosting": {
+        "test_RMSE": 1.5802,
+        "test_MAE": 1.1823,
+        "test_R2": -0.0251,
+        "cv_RMSE_mean": 1.6009
+      },
+      "Naive Mean Baseline": {
+        "test_RMSE": 1.5608,
+        "test_MAE": 1.1701,
+        "test_R2": 0.0
+      }
+    },
+    "note": "Weak R2 across all models indicates delivery_lag_days has little linear/nonlinear signal in the available order-level features once distance and promised-window are accounted for; treated as a genuine finding, see report Section 5.4."
+  },
+  "cost_distance_fit": {
+    "slope": 1.1939,
+    "intercept": 13.3893
+  },
+  "optimization": {
+    "current_total_delivery_cost": 88612.74,
+    "optimized_total_delivery_cost": 87132.85,
+    "savings_pct": 1.67,
+    "warehouse_capacity_used": {
+      "Central": 1552,
+      "North": 1743,
+      "South": 1304
+    },
+    "zone_assignment": {
+      "Zone-1": {
+        "assigned_warehouse": "South",
+        "fraction": 1.0
+      },
+      "Zone-2": {
+        "assigned_warehouse": "North",
+        "fraction": 1.0
+      },
+      "Zone-3": {
+        "assigned_warehouse": "Central",
+        "fraction": 1.0
+      },
+      "Zone-4": {
+        "assigned_warehouse": "Central",
+        "fraction": 1.0
+      },
+      "Zone-5": {
+        "assigned_warehouse": "Central",
+        "fraction": 1.0
+      },
+      "Zone-6": {
+        "assigned_warehouse": "South",
+        "fraction": 0.602
+      },
+      "Zone-7": {
+        "assigned_warehouse": "North",
+        "fraction": 1.0
+      },
+      "Zone-8": {
+        "assigned_warehouse": "North",
+        "fraction": 1.0
+      }
+    },
+    "zones_reassigned": {
+      "Zone-1": {
+        "from": "North",
+        "to": "South"
+      },
+      "Zone-4": {
+        "from": "North",
+        "to": "Central"
+      },
+      "Zone-5": {
+        "from": "North",
+        "to": "Central"
+      },
+      "Zone-6": {
+        "from": "North",
+        "to": "South"
+      },
+      "Zone-8": {
+        "from": "Central",
+        "to": "North"
+      }
+    }
+  }
+}

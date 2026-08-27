@@ -1,0 +1,134 @@
+{
+  "raw_shape": [
+    4060,
+    11
+  ],
+  "missing_before": {
+    "order_id": 0,
+    "order_date": 0,
+    "promised_date": 121,
+    "delivered_date": 0,
+    "warehouse": 0,
+    "customer_zone": 40,
+    "sku": 0,
+    "quantity": 0,
+    "unit_price": 61,
+    "delivery_distance_km": 81,
+    "delivery_cost": 182
+  },
+  "dtypes_before": {
+    "order_id": "int64",
+    "order_date": "datetime64[us]",
+    "promised_date": "datetime64[us]",
+    "delivered_date": "datetime64[us]",
+    "warehouse": "str",
+    "customer_zone": "str",
+    "sku": "str",
+    "quantity": "int64",
+    "unit_price": "float64",
+    "delivery_distance_km": "float64",
+    "delivery_cost": "float64"
+  },
+  "warehouse_values_before": [
+    " north",
+    "CENTRAL",
+    "Central",
+    "NORTH ",
+    "North",
+    "North ",
+    "South",
+    "central",
+    "south "
+  ],
+  "warehouse_values_after": [
+    "Central",
+    "North",
+    "South"
+  ],
+  "n_duplicates_removed": 60,
+  "shape_after_dedup": [
+    4000,
+    11
+  ],
+  "n_impossible_dates_fixed": 12,
+  "n_negative_quantity_fixed": 9,
+  "n_zero_price_flagged": 8,
+  "missing_after_impute": {
+    "order_id": 0,
+    "order_date": 0,
+    "promised_date": 0,
+    "delivered_date": 0,
+    "warehouse": 0,
+    "customer_zone": 0,
+    "sku": 0,
+    "quantity": 0,
+    "unit_price": 0,
+    "delivery_distance_km": 0,
+    "delivery_cost": 0
+  },
+  "iqr_bounds_delivery_cost": [
+    4.07,
+    39.76
+  ],
+  "n_outliers_detected": 102,
+  "delivery_cost_mean_before_cap": 23.58,
+  "delivery_cost_mean_after_cap": 22.15,
+  "delivery_cost_std_before_cap": 21.69,
+  "delivery_cost_std_after_cap": 6.9,
+  "on_time_rate_pct": 47.75,
+  "minmax_stats": {
+    "quantity": {
+      "min": 1.0,
+      "max": 12.0
+    },
+    "unit_price": {
+      "min": 3.67,
+      "max": 193.15
+    },
+    "delivery_distance_km": {
+      "min": 0.06,
+      "max": 42.9
+    },
+    "delivery_cost": {
+      "min": 4.07,
+      "max": 39.76
+    }
+  },
+  "zscore_stats": {
+    "quantity": {
+      "mean": 4.21,
+      "std": 1.79
+    },
+    "unit_price": {
+      "mean": 24.81,
+      "std": 13.38
+    },
+    "delivery_distance_km": {
+      "mean": 7.34,
+      "std": 4.53
+    },
+    "delivery_cost": {
+      "mean": 22.15,
+      "std": 6.9
+    }
+  },
+  "final_shape": [
+    4000,
+    13
+  ],
+  "final_columns": [
+    "order_id",
+    "order_date",
+    "promised_date",
+    "delivered_date",
+    "warehouse",
+    "customer_zone",
+    "sku",
+    "quantity",
+    "unit_price",
+    "delivery_distance_km",
+    "delivery_cost",
+    "delivery_lag_days",
+    "on_time"
+  ]
+}

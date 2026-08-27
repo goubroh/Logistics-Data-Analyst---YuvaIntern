@@ -1,0 +1,142 @@
+{
+  "descriptive_stats": {
+    "quantity": {
+      "count": 4000.0,
+      "mean": 4.21,
+      "std": 1.79,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 4.0,
+      "75%": 5.0,
+      "max": 12.0
+    },
+    "unit_price": {
+      "count": 4000.0,
+      "mean": 24.81,
+      "std": 13.38,
+      "min": 3.67,
+      "25%": 15.72,
+      "50%": 21.82,
+      "75%": 30.46,
+      "max": 193.15
+    },
+    "delivery_distance_km": {
+      "count": 4000.0,
+      "mean": 7.34,
+      "std": 4.53,
+      "min": 0.06,
+      "25%": 4.02,
+      "50%": 6.39,
+      "75%": 9.75,
+      "max": 42.9
+    },
+    "delivery_cost": {
+      "count": 4000.0,
+      "mean": 22.15,
+      "std": 6.9,
+      "min": 4.07,
+      "25%": 17.46,
+      "50%": 21.26,
+      "75%": 26.38,
+      "max": 39.76
+    },
+    "delivery_lag_days": {
+      "count": 4000.0,
+      "mean": 3.19,
+      "std": 1.58,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 17.0
+    }
+  },
+  "correlation_matrix": {
+    "quantity": {
+      "quantity": 1.0,
+      "unit_price": -0.016,
+      "delivery_distance_km": -0.023,
+      "delivery_cost": 0.21,
+      "delivery_lag_days": -0.004
+    },
+    "unit_price": {
+      "quantity": -0.016,
+      "unit_price": 1.0,
+      "delivery_distance_km": -0.02,
+      "delivery_cost": -0.021,
+      "delivery_lag_days": -0.012
+    },
+    "delivery_distance_km": {
+      "quantity": -0.023,
+      "unit_price": -0.02,
+      "delivery_distance_km": 1.0,
+      "delivery_cost": 0.783,
+      "delivery_lag_days": 0.011
+    },
+    "delivery_cost": {
+      "quantity": 0.21,
+      "unit_price": -0.021,
+      "delivery_distance_km": 0.783,
+      "delivery_cost": 1.0,
+      "delivery_lag_days": 0.012
+    },
+    "delivery_lag_days": {
+      "quantity": -0.004,
+      "unit_price": -0.012,
+      "delivery_distance_km": 0.011,
+      "delivery_cost": 0.012,
+      "delivery_lag_days": 1.0
+    }
+  },
+  "by_warehouse": {
+    "orders": {
+      "Central": 1350,
+      "North": 1516,
+      "South": 1134
+    },
+    "avg_cost": {
+      "Central": 22.1,
+      "North": 22.01,
+      "South": 22.41
+    },
+    "avg_distance": {
+      "Central": 7.23,
+      "North": 7.29,
+      "South": 7.53
+    },
+    "on_time_rate": {
+      "Central": 0.47,
+      "North": 0.48,
+      "South": 0.49
+    }
+  },
+  "by_zone_cost": {
+    "Zone-1": 22.76,
+    "Zone-8": 22.75,
+    "Zone-2": 22.56,
+    "Zone-6": 22.24,
+    "Zone-3": 21.85,
+    "Zone-5": 21.8,
+    "Zone-4": 21.71,
+    "Zone-7": 21.43
+  },
+  "top_skus": {
+    "SKU-0077": 203,
+    "SKU-0069": 203,
+    "SKU-0002": 197,
+    "SKU-0028": 195,
+    "SKU-0103": 190,
+    "SKU-0083": 188,
+    "SKU-0027": 188,
+    "SKU-0005": 186,
+    "SKU-0053": 185,
+    "SKU-0082": 183
+  },
+  "weekly_volume_stats": {
+    "mean": 129.0,
+    "std": 22.7,
+    "min": 58,
+    "max": 161
+  },
+  "corr_distance_cost": 0.783
+}
